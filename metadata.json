@@ -1,0 +1,6 @@
+{
+  "name": "Jadwal Perkuliahan STI Semester 3 | ITEBIS PGRI Dewantara",
+  "description": "Jadwal perkuliahan resmi Prodi Sistem dan Teknologi Informasi Semester 3 (TA Gasal 2026/2027, Angkatan 2025) ITEBIS PGRI Dewantara Jombang lengkap dengan pengumuman ETS/EAS, tugas harian, ucapan tanggal khusus, dan mode admin statis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

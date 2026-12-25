@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "tasks": [],
+  "announcements": [
+    {
+      "id": "ann-ets-default",
+      "type": "ETS",
+      "targetClass": "ALL",
+      "title": "Jadwal Evaluasi Tengah Semester (ETS) Gasal 2026/2027",
+      "dateRange": "Contoh · Atur tanggal resmi di Mode Admin",
+      "location": "Ruang 207–209, R. Sidang Mnj & Lab. Komputer",
+      "notes": "Pastikan kartu ujian dan presensi telah diverifikasi. Pengumuman ini dapat diperbarui sewaktu-waktu melalui Mode Admin lalu di-export ke JSON.",
+      "active": true,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "ann-eas-default",
+      "type": "EAS",
+      "targetClass": "ALL",
+      "title": "Persiapan Evaluasi Akhir Semester (EAS) Gasal 2026/2027",
+      "dateRange": "Contoh · Atur tanggal resmi di Mode Admin",
+      "location": "Sesuai jadwal ruang kuliah & Lab. Komputer",
+      "notes": "Mahasiswa wajib memenuhi kehadiran minimal 75% untuk dapat mengikuti EAS/UAS sesuai keterangan resmi Program Studi STI.",
+      "active": true,
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    }
+  ],
+  "greetings": [
+    {
+      "id": "greet-natal",
+      "eventName": "Selamat Natal",
+      "dateMode": "single",
+      "startDate": "12-25",
+      "headline": "Selamat Hari Raya Natal",
+      "message": "Semoga damai, sukacita, dan kehangatan Natal menyertai seluruh sivitas akademika Program Studi Sistem dan Teknologi Informasi ITEBIS PGRI Dewantara Jombang.",
+      "subMessage": "25 Desember · Salam hangat dari Prodi STI Angkatan 2025",
+      "theme": "christmas",
+      "active": true
+    },
+    {
+      "id": "greet-tahun-baru",
+      "eventName": "Tahun Baru Masehi",
+      "dateMode": "range",
+      "startDate": "01-01",
+      "endDate": "01-02",
+      "headline": "Selamat Tahun Baru",
+      "message": "Mari sambut tahun yang baru dengan semangat belajar, kolaborasi, dan inovasi baru di bidang Sistem dan Teknologi Informasi.",
+      "subMessage": "1–2 Januari · Semangat menempuh semester dengan lebih baik",
+      "theme": "blue-violet",
+      "active": true
+    }
+  ]
+}
